@@ -135,10 +135,6 @@
       {
         "icon": "brand:telegram",
         "url": "https://t.me/maffloppe"
-      },
-      {
-        "icon": "brand:discord",
-        "url": "https://discord.com/users/957921949240148048"
       }
     ],
     "variant": "chip",
